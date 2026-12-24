@@ -25,6 +25,10 @@ Shopify / frontend work on:
 - [montrealnutfactory.com](https://montrealnutfactory.com)
 - [drinkesspo.com](https://drinkesspo.com)
 
+## Shopify Code
+
+Portfolio samples of my Shopify work are in my [shopify-liquid-snippets repository](https://github.com/jamil11991/shopify-liquid-snippets): a custom Liquid section with theme-editor settings, a reusable product card snippet, and cart drawer JavaScript using the AJAX Cart API.
+
 ## Problem Solving
 
 I practise problem solving in JavaScript — arrays, strings, and everyday coding challenges — and keep my honest practice solutions in my [problem-solving repository](https://github.com/jamil11991/problem-solving). Each solution includes a short explanation of the approach, so the thinking is as visible as the code.
